@@ -1,0 +1,38 @@
+basic loops in python
+For Loop
+For loops is used to iterate over a sequence such as a list, tuple, string or range. It allow to execute a block of code repeatedly, once for each item in the sequence.
+
+a sample program
+n = 4
+for i in range(0, n):
+    print(i)
+This code prints the numbers from 0 to 3 (inclusive) using a for loop that iterates over a range from 0 to n-1 (where n = 4).
+
+While Loop
+In Python, a while loop is used to execute a block of statements repeatedly until a given condition is satisfied. When the condition becomes false, the line immediately after the loop in the program is executed.
+
+In below code, loop runs as long as the condition cnt < 3 is true. It increments the counter by 1 on each iteration and prints "Hello Geek" three times.
+
+cnt = 0
+while (cnt < 3):
+    cnt = cnt + 1
+    print("Hello Geek")
+
+Continue Statement
+The continue statement in Python returns the control to the beginning of the loop.
+
+for letter in 'geeksforgeeks':
+    if letter == 'e' or letter == 's':
+        continue
+    print('Current Letter :', letter)
+The continue statement is used to skip the current iteration of a loop and move to the next iteration. It is useful when we want to bypass certain conditions without terminating the loop.
+
+Break Statement
+The break statement in Python brings control out of the loop.
+
+for letter in 'geeksforgeeks':
+    if letter == 'e' or letter == 's':
+        break
+​
+print('Current Letter :', letter)
+
